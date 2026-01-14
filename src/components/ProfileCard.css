@@ -1,0 +1,55 @@
+.card {
+    background-color: white;
+    width: 350px;
+    border-radius: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    text-align: center;
+}
+
+.card-header {
+    height: 125px;
+    background: linear-gradient(to right, #910aff, #2b57ff);
+}
+
+.card-body {
+    padding: 0 30px 30px;
+}
+
+.profile-image {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    margin-top: -75px;
+    border: 5px solid white;
+    object-fit: cover;
+}
+
+.name {
+    font-size: 36px;
+    font-weight: 600;
+    margin: 15px 0 10px;
+    color: #333;
+}
+
+.description {
+    font-size: 16px;
+    color: #666;
+    margin-bottom: 25px;
+    line-height: 1.5;
+}
+
+.contact-button {
+    background-color: #2b57ff;
+    color: white;
+    border: none;
+    padding: 12px 40px;
+    border-radius: 25px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.contact-button:hover {
+    background-color: #1e40cc;
+}
